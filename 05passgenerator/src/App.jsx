@@ -50,7 +50,7 @@ function App() {
             readOnly
             ref={passwordRef}
           />
-          <button className='outline-none bg-blue-500 text-black px-3 py-0.5 shrink-0'
+          <button className='bg-purple-500 hover:bg-purple-600 active:bg-purple-700 hover:scale-105 active:scale-95 transition-all duration-200 text-white px-5 py-2 rounded-lg'
           onClick={copytoclipboard}>Copy</button>
 
         </div>
